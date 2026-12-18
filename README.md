@@ -1,12 +1,20 @@
 # k-icos
 
 [![Latest Release](https://img.shields.io/github/v/tag/kalisio/k-icos?sort=semver&label=latest)](https://github.com/kalisio/k-icos/releases)
-[![CI](https://github.com/kalisio/k-icos/actions/workflows/main.yaml/badge.svg)](https://github.com/kalisio/k-icos/actions/workflows/main.yaml)
-[![Quality Gate Status](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-k-icos&metric=alert_status&token=sqb_3891e8f9a97b99768c44c00665bcf366a7662998)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-k-icos)
-[![Maintainability Issues](https://sonar.portal.kalisio.com/api/project_badges/measure?project=kalisio-k-icos&metric=software_quality_maintainability_issues&token=sqb_3891e8f9a97b99768c44c00665bcf366a7662998)](https://sonar.portal.kalisio.com/dashboard?id=kalisio-k-icos)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A [Krawler](https://kalisio.github.io/krawler/) based service to download atmospheric data from the [ICOS Data Portal](https://data.icos-cp.eu/portal/).
+
+
+> [!IMPORTANT]
+> This job has moved to the [`krawler-ekosystem`](https://github.com/kalisio/krawler-ekosystem) monorepo.
+>
+> Please use and follow the version maintained in [`packages/krawler-icos`](https://github.com/kalisio/krawler-ekosystem/tree/master/packages/krawler-icos) from now on.
+>
+> This repository is no longer maintained.
+
+
+<details> <summary>Legacy documentation</summary>
 
 ## Description
 
@@ -50,10 +58,19 @@ We personally use [Kargo](https://kalisio.github.io/kargo/) to deploy the servic
 
 Please refer to [contribution section](./CONTRIBUTING.md) for more details.
 
+</details>
+
 ## License
 
 Licensed under the [MIT license](LICENSE).
 
-Copyright (c) 2017-20xx [Kalisio](https://kalisio.com)
+Copyright (c) 2017-present [Kalisio](https://kalisio.com)
 
-[![Kalisio](https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-black-256x84.png)](https://kalisio.com)
+
+<a href="https://kalisio.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg">
+    <img alt="Kalisio" src="https://kalisio.github.io/kalisioscope/kalisio/kalisio-logo-light.svg" height="96">
+  </picture>
+</a>
